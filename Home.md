@@ -8,7 +8,7 @@ spring.data.mongodb.host=ds45454.mlab.com
 spring.data.mongodb.port=66767
 
 #user y password
-spring.data.mongodb.usernametusuario
+spring.data.mongodb.username=tusuario
 spring.data.mongodb.password=tupassword
 
 # Base de datos
